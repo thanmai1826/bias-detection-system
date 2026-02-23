@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+models/bias_model.pkl
+models/tfidf_vectorizer.pkl
+.DS_Store
